@@ -1,10 +1,10 @@
 import java.time.LocalDate;
 
-public class Assesment extends Assignment {
+public class Assessment extends Assignment {
 	private String chapter;
 	private String type;
 	
-	public Assesment(String title, LocalDate dueDate, String chapter, String type) {
+	public Assessment(String title, LocalDate dueDate, String chapter, String type) {
 		super(title,dueDate);
 		this.chapter = chapter;
 		this.type = type;

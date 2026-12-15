@@ -4,6 +4,7 @@ import java.util.ArrayList;
 
 public class FileManager {
 	private String fileName;
+	//Used ChatGPT to help with class
 	
 	public FileManager(String fileName) {
 		this.fileName = fileName;
@@ -26,8 +27,8 @@ public class FileManager {
 						output.println(h.getDueDate());
 						output.println(h.getTopic());
 						output.println(h.isCompleted());
-					} else if (a instanceof Assesment) {
-						Assesment test = (Assesment) a;
+					} else if (a instanceof Assessment) {
+						Assessment test = (Assessment) a;
 						output.println("ASSESSMENT");
 						output.println(test.getTitle());
 						output.println(test.getDueDate());

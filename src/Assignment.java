@@ -1,8 +1,9 @@
 import java.time.LocalDate;
+import java.time.temporal.ChronoUnit;
 
 public class Assignment implements Completable{
 	private String title;
-	private LocalDate dueDate;
+	private LocalDate dueDate; //Used ChatGPT to help with this
 	private boolean isCompleted;
 	
 	public Assignment (String title, LocalDate dueDate) {
@@ -34,6 +35,7 @@ public class Assignment implements Completable{
 		isCompleted = true;
 	}
 	
+	//Used ChatGPT to help with this
 	public boolean isOverdue() {
 		LocalDate currentDate = LocalDate.now();
 		if (this.dueDate.isBefore(currentDate) && !isCompleted) {
@@ -42,9 +44,10 @@ public class Assignment implements Completable{
 		return false;
 	}
 	
+	//Used ChatGPT to help with this
 	public long getDaysUntilDue() {
-	    return LocalDate.now().until(dueDate).getDays();
-	}
+    return ChronoUnit.DAYS.between(LocalDate.now(), dueDate);
+  }
 	
 	public String toString() {
 		return this.title + " is due on: " + this.dueDate + 
