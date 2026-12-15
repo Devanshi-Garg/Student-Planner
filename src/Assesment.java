@@ -10,7 +10,7 @@ public class Assesment extends Assignment {
 		this.type = type;
 	}
 	
-	public String getChater() {
+	public String getChapter() {
 		return this.chapter;
 	}
 	

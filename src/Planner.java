@@ -4,12 +4,12 @@ import java.util.Scanner;
 
 public class Planner {
 	private ArrayList<Course> courses;
-	// private FileManager fileManager;
+	private FileManager fileManager;
 	private Scanner input;
 
 	public Planner() {
 		courses = new ArrayList<Course>();
-		// fileManager = new FileManager("planner.txt");
+		fileManager = new FileManager("planner.txt");
 		input = new Scanner(System.in);
 	}
 
@@ -115,4 +115,18 @@ public class Planner {
 		System.out.println("Assignment successfully added!");
 	}
 	
+	public int countIncomplete(ArrayList<Assignment> assignments, int index) {
+	    if (index == assignments.size()) {
+	        return 0;
+	    }
+	    int count = 0;
+	    if (!assignments.get(index).isCompleted()) {
+	        count = 1;
+	    }
+	    return count + countIncomplete(assignments, index + 1);
+	}
+	
+	public void savePlanner() {
+	    fileManager.savePlanner(courses);
+	}
 }
