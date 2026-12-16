@@ -24,16 +24,15 @@ The program automatically saves the planner information to a text file named
 
 
 3. Classes and Their Roles
-| Class / Interface | Role |
-|---|---|
-| `Driver` | Contains the main method and starts the program. |
-| `Planner` | Controls the application, displays the menu, accepts user input, and manages courses and assignments. |
-| `Course` | Stores course information, including the course name, course code, professor, and assignments. |
-| `Assignment` | Parent class that stores general assignment information, such as the title, due date, and completion status. |
-| `Homework` | Subclass of Assignment that includes an additional topic field. |
-| `Assesment` | Subclass of Assignment that represents quizzes and exams and stores the chapter and assessment type. |
-| `Completable` | Interface that defines methods for checking whether an assignment is completed and marking it as complete. |
-| `FileManager` | Handles saving planner information to a text file. |
+Class / Interface | Role
+ - Driver: Contains the main method and starts the program.
+ - Planner: Controls the application, displays the menu, accepts user input, and manages courses and assignments.
+ - Course: Stores course information, including the course name, course code, professor, and assignments.
+ - Assignment: Parent class that stores general assignment information, such as the title, due date, and completion status.
+ - Homework: Subclass of Assignment that includes an additional topic field.
+ - Assessment: Subclass of Assignment that represents quizzes and exams and stores the chapter and assessment type.
+ - Completable: Interface that defines methods for checking whether an assignment is completed and marking it as complete.
+ - FileManager: Handles saving planner information to a text file. 
 
 
 4. Features
