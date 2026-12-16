@@ -9,6 +9,7 @@ and mark assignments as completed. The goal of this project is to motivate stude
 responsibilities, and provide them with a simple way to manage it.  
 
 
+
 2. Instruction for Compiling and Running
    
 Requirements 
@@ -25,6 +26,7 @@ The program automatically saves the planner information to a text file named
 planner.txt when the user chooses to save or exits the program.
 
 
+
 3. Classes and Their Roles
    
 Class / Interface | Role
@@ -36,6 +38,7 @@ Class / Interface | Role
  - Assessment: Subclass of Assignment that represents quizzes and exams and stores the chapter and assessment type.
  - Completable: Interface that defines methods for checking whether an assignment is completed and marking it as complete.
  - FileManager: Handles saving planner information to a text file. 
+
 
 
 4. Features
@@ -50,6 +53,7 @@ The Student Planner includes the following features:
 - Count Incomplete Assignments: Calculate the number of assignments that have not yet been completed using recursion.
 - Check Due Dates: Determine whether assignments are overdue and calculate the number of days until they are due.
 - Save Planner: Write course and assignment information to a text file so that the information is stored outside the program.
+
 
 
 5. Challenges Faced and What I Learned
@@ -67,6 +71,7 @@ I also learned how to use file output to save information to a text file. This r
 the information so that courses and their assignments could be written in a structured format.
 
 
+
 6. Debugging Summary
 
 Bug 1: Text File Not Appearing After Saving
@@ -82,6 +87,7 @@ not been completed. I needed to account for both completed and incomplete assign
 stopped when it reached the end of the ArrayList. I reviewed the recursive method and tested it with different 
 situations, including an empty list, a list where all assignments were completed, and a list containing a mixture 
 of completed and incomplete assignments. 
+
 
 
 7. Initial Proposal
