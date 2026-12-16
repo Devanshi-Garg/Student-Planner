@@ -1,0 +1,16 @@
+COURSE
+Computer Science
+CMSC131
+Professor Smith
+HOMEWORK
+Programming Homework
+2027-01-10
+Java
+false
+ASSESSMENT
+Chapter 3 Quiz
+2027-01-15
+Chapter 3
+Quiz
+false
+END_COURSE

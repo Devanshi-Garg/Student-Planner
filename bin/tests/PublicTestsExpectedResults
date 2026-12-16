@@ -1,0 +1,43 @@
+
+TEST 1: Assignment Creation
+Chapter 1 Homework
+2027-01-01
+false
+
+TEST 2: Assignment Setters
+Chapter 2 Homework
+2027-01-05
+true
+
+TEST 3: Homework Methods
+Java
+Object Oriented Programming
+Programming Homework
+
+TEST 4: Assessment Methods
+Chapter 3
+Quiz
+Chapter 4
+Exam
+
+TEST 5: Course Methods
+Computer Science
+CMSC131
+Professor Smith
+
+TEST 6: Course Assignments
+2
+Programming Homework
+Chapter 3 Quiz
+
+TEST 7: Find Course
+null
+
+TEST 8: Count Incomplete Assignments
+2
+
+TEST 9: Days Until Due
+5
+
+TEST 10: Save Planner
+Planner saved!
