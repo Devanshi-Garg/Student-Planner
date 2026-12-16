@@ -63,6 +63,7 @@ the information so that courses and their assignments could be written in a stru
 
 
 6. Debugging Summary
+
 Bug 1: Text File Not Appearing After Saving
 One issue I encountered was having the savePlanner() method run successfully. Even though the method logic
 seemed to be correct, I could not find where the text file that was supposed to be created. I initially thought
