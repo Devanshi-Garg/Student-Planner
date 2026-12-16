@@ -80,6 +80,7 @@ of completed and incomplete assignments.
 
 
 7. Initial Proposal
+
 For this project I am planning to create a Student Planner/Assignment tracker, that I will hopefully use more
 consistently in the following semesters. The program will help me organize all my homework assignments, projects,
 quizzes and important dates/deadlines in one place. It will also have classes where I can organize all the courses
