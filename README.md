@@ -2,13 +2,15 @@ Student Planner - Assignment Tracker
 
 
 1. Project Overview
+   
 The Student Planner is designed to help students organize their courses and keep track of their assignments, homework,
 quizzes, and exams. The program allows users to create courses, add assignments with due dates, view their assignments,
 and mark assignments as completed. The goal of this project is to motivate students to keep track of their academic
 responsibilities, and provide them with a simple way to manage it.  
 
 
-3. Instruction for Compiling and Running 
+3. Instruction for Compiling and Running
+   
 Requirements 
 - Java Development Kit (JDK)
 - Eclipse IDE 
@@ -20,10 +22,11 @@ Running the Program in Eclipe
 4. Enter the number corresponding to the action you want to perform.
 
 The program automatically saves the planner information to a text file named 
-`planner.txt` when the user chooses to save or exits the program.
+planner.txt when the user chooses to save or exits the program.
 
 
 3. Classes and Their Roles
+   
 Class / Interface | Role
  - Driver: Contains the main method and starts the program.
  - Planner: Controls the application, displays the menu, accepts user input, and manages courses and assignments.
@@ -36,6 +39,7 @@ Class / Interface | Role
 
 
 4. Features
+   
 The Student Planner includes the following features:
 
 - Add Courses: Create courses by entering the course name, course code, and professor.
@@ -49,6 +53,7 @@ The Student Planner includes the following features:
 
 
 5. Challenges Faced and What I Learned
+   
 One of the main challenges I faced while developing this project was organizing the different classes and 
 deciding how they should interact. I had to determine which information belonged in each class and how to avoid 
 repeating code. I solved this issue by creating a UML before starting my program, allowing me to see which class 
