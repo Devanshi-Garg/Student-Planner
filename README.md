@@ -9,7 +9,7 @@ and mark assignments as completed. The goal of this project is to motivate stude
 responsibilities, and provide them with a simple way to manage it.  
 
 
-3. Instruction for Compiling and Running
+2. Instruction for Compiling and Running
    
 Requirements 
 - Java Development Kit (JDK)
